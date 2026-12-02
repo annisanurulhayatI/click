@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Sepucuk surat dan pelukan kecil buat kamu.">
+<title>₍^. .^₎⟆</title>
+<style>
+:root{color-scheme:light;--ink:#3f3254;--muted:#625471;--violet:#573c77;--line:#dfd1ec}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:radial-gradient(ellipse at 18% 10%,#fde4ec,transparent 47%),radial-gradient(ellipse at 86% 18%,#e6dcff,transparent 53%),#faf5ff;font:17px/1.6 system-ui,sans-serif}a{color:inherit}header{max-width:1100px;margin:auto;display:flex;justify-content:space-between;align-items:center;padding:22px 26px;border-bottom:1px solid var(--line);gap:12px}header a{text-decoration:none;font-weight:700}nav{display:flex;gap:20px;font-size:.9rem}main{max-width:1100px;margin:auto;padding:0 26px}.hero{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:42px;padding:64px 0 58px}h1,h2{font-family:Georgia,serif;line-height:1.02;letter-spacing:-.045em;margin:0}h1{font-size:clamp(3.4rem,8vw,6.65rem)}h1 em{color:#704e90;font-weight:normal}h2{font-size:clamp(2.25rem,6vw,3.5rem)}p{color:var(--muted)}.hero p{max-width:390px;margin:22px 0 26px}.button,button{display:inline-block;border:1px solid var(--violet);border-radius:999px;background:var(--violet);color:white;font:700 .94rem/1.25 system-ui;padding:12px 20px;text-decoration:none;cursor:pointer}button:hover,.button:hover{background:#694a8d}button:focus-visible,a:focus-visible{outline:3px solid #9362af;outline-offset:4px}.scene{height:348px;border-radius:48% 48% 22px 22px;position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(165deg,#a797d5,#e5b8d9 70%,#ffd6cb);box-shadow:0 20px 45px #6c487b24}.moon{position:absolute;width:112px;height:112px;top:52px;right:18%;border-radius:50%;background:#fff0d6;box-shadow:0 0 46px #fff0d6ac}.star{position:absolute;color:#fff8eb;font-size:24px}.hill{position:absolute;bottom:-100px;width:130%;height:205px;left:-28%;border-radius:50%;background:#8472a7;transform:rotate(8deg)}.hill.two{left:24%;bottom:-112px;background:#9a82b2;transform:rotate(-12deg)}.bear{position:absolute;bottom:44px;left:49%;transform:translateX(-50%);width:146px;height:107px;border-radius:50% 50% 43% 43%;background:#ffe9cf;box-shadow:inset -9px -8px #ecc7ba}.ear{position:absolute;top:-13px;width:44px;height:44px;border:8px solid #ffe9cf;background:#efb8b5;border-radius:50%;z-index:-1}.ear:first-child{left:0}.ear:nth-child(2){right:0}.face{position:absolute;inset:26px 0 0;text-align:center;color:#5f465b;font-size:25px;letter-spacing:8px}.cheeks{position:absolute;top:57px;left:14px;right:14px;display:flex;justify-content:space-between;color:#d77593}.gift{position:absolute;bottom:-10px;left:51px;border-radius:9px;background:#a85278;color:white;width:45px;text-align:center;transform:rotate(-8deg);font-size:23px}.letter{padding:38px clamp(22px,6vw,72px);background:#fffaff;border:1px solid var(--line);border-radius:25px;scroll-margin-top:18px}.letter h2{margin-bottom:18px}.letter p{max-width:680px}.letter .sign{font-family:Georgia,serif;font-style:italic;font-size:1.35rem;color:#704e90}.tools{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:20px 0 42px}.card{background:#eee3fa;border:1px solid var(--line);border-radius:24px;padding:26px}.card:nth-child(2){background:#fae5ee}.card h3{font-family:Georgia,serif;font-size:1.65rem;margin:0}.card p{min-height:3.5em;margin:8px 0 16px}.card button{background:transparent;color:var(--violet)}.card button:hover{background:#fff9ff}.pulse{animation:pulse .55s ease}@keyframes pulse{50%{transform:translateX(-50%) scale(1.13)}}footer{text-align:center;color:var(--muted);padding:0 12px 30px;font-size:.9rem}@media(max-width:680px){header,main{padding-inline:19px}.hero{grid-template-columns:1fr;gap:30px;padding:42px 0 28px}.scene{height:270px}.moon{width:90px;height:90px;top:35px}.tools{grid-template-columns:1fr}.card p{min-height:0}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important}}html:focus-within{scroll-behavior:smooth}@media(prefers-reduced-motion:reduce){html:focus-within{scroll-behavior:auto}}
+
+[hidden]{display:none!important}
+main{min-height:calc(100svh - 70px);display:grid;align-content:center;padding-block:24px}
+.hero{padding-block:18px}
+.page-nav{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px auto 0;width:min(100%,680px)}
+.page-nav button:first-child{background:transparent;color:var(--violet)}
+.page-count{margin:0;text-align:center;font-size:.9rem;color:var(--muted)}
+.card,.ending{width:min(100%,680px);margin-inline:auto}
+#pesan{background:#fae5ee}
+.ending{text-align:center;padding:clamp(24px,7vw,64px) 18px;background:#fffaff;border:1px solid var(--line);border-radius:25px}
+.ending h2{font-size:clamp(2.25rem,8vw,4.7rem);line-height:1.12;color:var(--violet)}
+.hug-bear{display:inline-block}.hug-bear.pulse{animation:hug-pulse .55s ease}@keyframes hug-pulse{50%{transform:scale(1.18)}}
+.ending .heart{font-size:2.4rem;color:#a85278;margin:0 0 16px}
+[tabindex="-1"]:focus{outline:none}
+@media(max-width:680px){.hero{gap:18px}.scene{height:clamp(155px,32svh,270px)}.bear{bottom:28px}.letter{padding-block:24px}.letter p{margin-block:12px}}
+</style>
+</head>
+<body>
+<header><strong>♡ &nbsp; ₍^. .^₎⟆</strong><p class="page-count" id="page-count">1 / 5</p></header>
+<main>
+<section class="hero" data-page aria-labelledby="judul">
+<div><h1 id="judul" tabindex="-1">HAII<br><em>𑄝੭</em></h1><p>i made this for uu</p><button id="start" type="button">Open next page</button></div>
+<div class="scene" aria-hidden="true"><span class="star" style="top:18%;left:22%">✦</span><span class="star" style="top:43%;left:13%">✧</span><span class="star" style="top:29%;right:9%">✦</span><span class="star" style="top:32%;left:36%">·</span><div class="moon"></div><div class="hill"></div><div class="hill two"></div><div class="bear"><i class="ear"></i><i class="ear"></i><div class="face">•ᴥ•</div><div class="cheeks"><span>〰</span><span>〰</span></div><div class="gift">♡</div></div></div>
+</section>
+<section class="letter" id="surat" data-page hidden aria-labelledby="judul-surat">
+<h2 id="judul-surat" tabindex="-1">For u,</h2>
+<p>I hope you know that you deserve just as much kindness as you give to others. Don't ever blame yourself for things that were beyond your control. You don't have to carry the weight of everything, nor do you have to make sense of every ending. Some things simply don't turn out the way we hoped, and that's okay. Please don't be too hard on yourself for having a heart that feels deeply.</p>
+<p>I hope life treats you gently from here on. May you find peace in places you least expect, happiness in the smallest things that make you want to live longer, and people who make you feel loved without having to ask for it. Take all the time you need to heal. Beautiful things are still waiting for you, and you deserve to experience every single one of them.</p>
+<p class="sign">Super big HUG ♡</p>
+</section>
+<section class="card" id="pelukan" data-page hidden aria-labelledby="judul-pelukan"><h2 id="judul-pelukan" tabindex="-1">ADA MENGG<span class="hug-bear" aria-hidden="true">🐈‍⬛ ྀི</span></h2><p id="hug-message" aria-live="polite">Meng is ready to give you a hug, if you’d like one.</p><button id="hug" type="button">Give a hug ♡</button></section>
+<section class="card" id="pesan" data-page hidden aria-labelledby="judul-pesan"><h2 id="judul-pesan" tabindex="-1">A small message</h2><p id="note-message" aria-live="polite">I’ve left a little message here.</p><button id="note" type="button">open the letter</button></section>
+</section>
+<nav class="page-nav" id="page-nav" aria-label="Navigasi halaman" hidden>
+<button id="previous" type="button">Kembali</button>
+<button id="next" type="button">Lanjut</button>
+</nav>
+</main>
+<script>
+const pages = Array.from(document.querySelectorAll("[data-page]"));
+const navigation = document.getElementById("page-nav");
+const pageCount = document.getElementById("page-count");
+const next = document.getElementById("next");
+let pageIndex = 0;
+
+function showPage(index) {
+  pages[pageIndex].hidden = true;
+  pageIndex = index;
+  const page = pages[pageIndex];
+  page.hidden = false;
+  navigation.hidden = index === 0;
+  next.textContent = index === pages.length - 1 ? "Baca lagi" : "Lanjut";
+  pageCount.textContent = `${index + 1} / ${pages.length}`;
+  window.scrollTo(0, 0);
+  page.querySelector("[tabindex]").focus({ preventScroll: true });
+}
+
+document.getElementById("start").addEventListener("click", () => showPage(1));
+document.getElementById("previous").addEventListener("click", () => showPage(pageIndex - 1));
+next.addEventListener("click", () => showPage((pageIndex + 1) % pages.length));
+
+const hugs = [
+  "MIAWWWW. hug me againnn",
+  "R u sad? once again miaw, I will absorb your sadness.",
+  "If you still want a hug, I’m always here miaww.♡"
+];
+const notes = [
+  "It's not your fault, it was never your fault.",
+];
+function connectButton(id, messages, afterClick) {
+  let index = 0;
+  document.getElementById(id).addEventListener("click", () => {
+    document.getElementById(id + "-message").textContent = messages[index];
+    index = (index + 1) % messages.length;
+    afterClick?.();
+  });
+}
+const bear = document.querySelector(".hug-bear");
+connectButton("hug", hugs, () => {
+  bear.classList.remove("pulse");
+  requestAnimationFrame(() => requestAnimationFrame(() => bear.classList.add("pulse")));
+});
+connectButton("note", notes);
+</script>
+</body>
+</html>
